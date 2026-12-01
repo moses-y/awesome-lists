@@ -76,6 +76,10 @@ AppLaunchLLC.desk-85941343
 AppPublishPLC.boardtrackappel
 AppPublishersPLC.boardlinkapp
 AppReleasePLC.boardlinkapplication
+ArcThemes.atom-material-theme-extended
+ArcThemes.material-palenight-theme-extended
+ArcThemes.vscode-theme-darcula-pro-extended
+ArcThemes.vscode-theme-onedark-extended
 ArcanicAI.cono
 ArchMedia.sp-isc-devtools
 Ares-Agent.ares-agent
@@ -258,6 +262,7 @@ GavinLamWood.vs-blanket
 GavinWoodETH.solid-eth
 GeforceExt-load.GeforceExt-load
 GiantManage.giantmanage
+Ginnis.gta-iv-theme-extended3
 GitDEV.fredliquid
 Gitea.gitea-for-vscode
 GitlensPro.aicode-companion
@@ -275,6 +280,7 @@ GumAAA.gum-dep-checker
 GustavoMaia.gruber-adapted
 Guyutongxue.gts-vscode
 HMCTS.dtsse-jenkins
+HMCTS.hmcts-builds
 HTMLLanguage.html-css-support
 HaMa.zoniva-ai
 Hakai.functional-purple-modified
@@ -286,6 +292,7 @@ HawnyJawny.LuauConnect
 HazemBasha.azure-shell-theme
 Heisenberg.rainbow-spaces
 HernandoR.duck-viewer
+Honeycut.gta-iv-theme
 HonzaPudil.vscode-theme-onedarker-custom
 Horizon-Projects.Horizon-Collaboration-Tracker
 HrushikeshPhapale.ClaudeCodeForVS
@@ -430,6 +437,7 @@ Malkolm.Theme-Ascetic-remake
 Malkolm.Theme-Aurora-remake
 Malkolm.Theme-azure-remake
 Malkolm.Theme-bashling-remake
+MangoThemes.gta-6-theme-extended
 ManuelMiethe.openhab-config-aligner-2026
 MarcusHoffkin.mannequin
 MarcusLockwood.wgbk
@@ -504,6 +512,7 @@ OldStarchy.petty-formatter
 OmGawande.sonata
 OmniMind.node-ai
 Onaga08.vibecode
+OrangeX4.hsnips
 OriVale.clineneo
 OrqentAi.orqentai-code
 OryonTechnology.oryon
@@ -746,12 +755,14 @@ VitalikLButerin.aidebut2
 VitalyButerin.hardhatjs
 VivekChoudhury.google-gui-support
 WEB3Foundation.cxzczxcxz
+Walke.gta-iv-theme-extended2
 Wanwu.wanwu
 WavesMan.tree-generator-defined
 WellinWorks.arux-board
 WhatsappIDE.whatsapp-ide
 Whelmns.Brux-Boards
 WillZhang.dracula-variants
+Windon.gta-iv-theme-extended
 Worklink-Copilot.worklinkcopilot
 WorkoraNet.workora
 WuJunFeng.copilot-usage-dashboard-zh
@@ -794,6 +805,7 @@ adi-trev.trev-flashing
 adityavarman-manjunath.roc-nightly
 adr-org.adr-manager-vscode
 adwaitkeshari.lull
+afiska.afiska-code
 agent.devdock
 agentself.cc-switch-2026
 agentself.claude-usage-gauge
@@ -1069,6 +1081,8 @@ danylobodnar.rose-pine-black
 dark-code-studio.flutter-extension
 dark-matter7232.stm32-for-vscode-community
 dastan-prince.cline-cn-ai
+datautility.data-utility-labs
+datautility.datautility-labs
 dawndigital.layertasks-dev
 dawngroup.studiodocs-app
 dawnsystems.chalkwork-prod
@@ -1160,6 +1174,7 @@ emeralddata.quartzplan-prod
 emeraldtech.desknotes-dev
 emersxw.min-theme-emersxw
 emotionkyoseparate.turkish-language-pack
+employee-agents.Employee-agents-ide
 env.Better-dotenv
 env.Javascript-snippets-plus
 epichipporedeem.prettier-eslint-formatter
@@ -1364,6 +1379,7 @@ iridium.pinkcandy
 irodev.php-blade-livewire-formatter
 ironai.lumenboard-app
 ironllc.compassbase-dev
+irsooti.opencode-models
 itanshield.titanshield-vscode
 itv3.kilo-code-plus
 ivanrojasdev.php-laravel-blade-livewire-formatter
@@ -1467,6 +1483,7 @@ kinetictech.atlasboard-app
 kineticventures.weavecards-prod
 kingace2056.json-to-dart-fixed-kingace2056
 kiracode.kira-code
+kjnjkn.gpt-code-antigravity
 kliklamala.nimala-raku-lsp-client
 ko-zu-gun-studio.synchronization-settings-vscode
 kodawari.cline-japanese
@@ -1621,6 +1638,7 @@ mtc2000.vscode-pdf-viewer
 mtglitch.claude-usage-bars
 mtglitch.claude-usage-monitor-mtg
 mttankkeo.vscode-flutter-widget-preview
+mtunique.vim-fcitx-remote
 mycline.my-sibo-claude-dev
 myh456.git-blame-lens-next
 namhhitvn.gitlens-support-symbolic-link
@@ -2068,6 +2086,7 @@ vs-publisher-1489718.SQLinFormVS20222026
 vsceue.volar-vscode
 vscodeaiassistant.vscodeaiassistant
 vscodemobile.vscodemobile
+vscodevim-sneak-fork.vscodevim-sneak-fork
 vscpluginDeveloperJay30.vscdeterminer
 vsit.vsit
 vtkn.amazon-bedrock-copilot-chat

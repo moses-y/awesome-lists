@@ -1,21 +1,21 @@
 {
-  "generated_utc": "2026-11-30T15:14:33+00:00",
-  "total_records": 2793,
-  "total_malicious": 2721,
+  "generated_utc": "2026-12-01T16:46:32+00:00",
+  "total_records": 2815,
+  "total_malicious": 2743,
   "total_risky": 72,
   "severity_counts": {
-    "critical": 952,
-    "high": 1246,
+    "critical": 966,
+    "high": 1251,
     "low": 22,
-    "medium": 573
+    "medium": 576
   },
   "category_counts": {
     "copyright-violation": 15,
     "deprecated": 2,
     "expired-domain": 1,
-    "impersonation": 1227,
+    "impersonation": 1232,
     "impersonation-malware": 5,
-    "malware": 952,
+    "malware": 966,
     "owner-request": 8,
     "potentially-malicious": 4,
     "publisher-requested": 3,
@@ -34,22 +34,22 @@
     "spam": 157,
     "spam-malware": 5,
     "typo-squatting": 1,
-    "untrustworthy": 341
+    "untrustworthy": 344
   },
   "malicious_category_counts": {
     "copyright-violation": 15,
     "deprecated": 2,
     "expired-domain": 1,
-    "impersonation": 1227,
+    "impersonation": 1232,
     "impersonation-malware": 5,
-    "malware": 952,
+    "malware": 966,
     "owner-request": 8,
     "potentially-malicious": 4,
     "publisher-requested": 3,
     "spam": 157,
     "spam-malware": 5,
     "typo-squatting": 1,
-    "untrustworthy": 341
+    "untrustworthy": 344
   },
   "risky_category_counts": {
     "risky-ai-code-access": 9,
@@ -65,7 +65,7 @@
     "risky-remote-access": 15,
     "risky-tunnel": 5
   },
-  "total_publishers": 2162,
+  "total_publishers": 2179,
   "top_publishers": [
     [
       "pit00",
